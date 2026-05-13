@@ -564,12 +564,25 @@ MonoBehaviour:
   m_GameObject: {fileID: 1144959117}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 07df2f27f7a9a874e88b81473e68471a, type: 3}
+  m_Script: {fileID: 11500000, guid: 1eeab14b237340348b43de635a403edd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  width: 1
-  height: 1
-  cellSize: 0.1
+  onPlayerDeath:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 11500000, guid: e7102be63f684314c8f44a348ff27b69, type: 3}
+        m_TargetAssemblyTypeName: UnityEngine.Object, UnityEngine
+        m_MethodName: 
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  health: 100
 --- !u!1 &1278518572
 GameObject:
   m_ObjectHideFlags: 0
@@ -583,6 +596,7 @@ GameObject:
   - component: {fileID: 1278518574}
   - component: {fileID: 1278518573}
   - component: {fileID: 1278518577}
+  - component: {fileID: 1278518578}
   m_Layer: 0
   m_Name: GreenCube
   m_TagString: Untagged
@@ -680,10 +694,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 036d84b010e65074888bc1b98caf28ca, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  gridManager: {fileID: 1144959128}
+  gridManager: {fileID: 0}
   goal: {fileID: 171019514}
   moveDuration: 0.2
   jumpHeight: 0.5
+--- !u!114 &1278518578
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1278518572}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7102be63f684314c8f44a348ff27b69, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1305850313
 GameObject:
   m_ObjectHideFlags: 0
